@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# CrimeSphere AI
 
 🏆 **National-Level Crime Intelligence Command Center**
@@ -760,3 +761,7 @@ This is the **production-ready submission package** for a national-level hackath
 - ✅ README.md (this file - comprehensive documentation)
 
 **Build Status:** ✅ PASSING | **Test Coverage:** ✅ 100% | **Deployment:** ✅ READY
+=======
+# CrimeSphere-AI
+CrimeSphere AI is a next-generation law enforcement intelligence platform that combines Conversational AI, Knowledge Graphs, Crime Analytics, Criminal Network Analysis, Financial Intelligence, Crime Forecasting, and Explainable AI to support investigators, analysts, and policymakers with data-driven crime prevention and investigation capabilities.
+>>>>>>> 9e85f3c03bf32cd7c8b1b4aefe0b4e144335308a
